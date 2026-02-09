@@ -1,0 +1,36 @@
+{
+  "last_updated": "2024-06-01",
+  "today_events": [
+    {
+      "id": 1,
+      "country": "巴基斯坦",
+      "title": "巴基斯坦西北部雪灾持续",
+      "description": "最新消息：救援工作正在展开，主要道路部分恢复。",
+      "severity": "critical",
+      "date": "2024-06-01",
+      "time": "10:30",
+      "source": "GDACS",
+      "type": "other"
+    },
+    {
+      "id": 2,
+      "country": "印尼",
+      "title": "爪哇岛地震活动监测更新",
+      "description": "今日上午监测到3次小规模余震，无人员伤亡报告。",
+      "severity": "medium",
+      "date": "2024-06-01",
+      "time": "09:15",
+      "source": "中国地震台网",
+      "type": "earthquake"
+    }
+  ],
+  "predictions": [
+    {
+      "region": "菲律宾",
+      "type": "地震",
+      "description": "塔尔火山区域地震概率上升至70%",
+      "probability": 70,
+      "timeframe": "未来24小时"
+    }
+  ]
+}
