@@ -1,5 +1,5 @@
 {
-  "last_updated": "2024-06-01",
+  "last_updated": "2026-02-09",
   "today_events": [
     {
       "id": 1,
@@ -18,7 +18,7 @@
       "title": "爪哇岛地震活动监测更新",
       "description": "今日上午监测到3次小规模余震，无人员伤亡报告。",
       "severity": "medium",
-      "date": "2024-06-01",
+      "date": "2026-02-09",
       "time": "09:15",
       "source": "中国地震台网",
       "type": "earthquake"
